@@ -1,7 +1,7 @@
 import enum
 # Using enum class create enumerations
 class ConstraintSatisfaction(enum.Enum):
-   UNACCEPTABLE = 1
+   EXTREMELY_DISSATISFIED = 1
    NOT_SATISFIED = 2
    BARELY_SATISFIED = 3
    FAIR = 4
